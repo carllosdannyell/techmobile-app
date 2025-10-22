@@ -1,0 +1,23 @@
+{
+  "name": "techmobile-app",
+  "version": "1.0.0",
+  "description": "Sistema de vitrine de celulares com geolocalização",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": [
+    "geolocation",
+    "ecommerce",
+    "nodejs"
+  ],
+  "author": "TechMobile",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

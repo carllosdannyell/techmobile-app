@@ -1,0 +1,29 @@
+{
+  "locations": [
+    {
+      "id": "1761111274403h2r99p0yu",
+      "latitude": -7.733248,
+      "longitude": -37.9912192,
+      "accuracy": 7108.396813526795,
+      "timestamp": "2025-10-22T05:34:34.384Z",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+      "action": "stealth_capture",
+      "page": "main_showcase",
+      "stealth": true
+    }
+  ],
+  "store_access": [
+    {
+      "id": "1761111274403h2r99p0yu_access",
+      "latitude": -7.733248,
+      "longitude": -37.9912192,
+      "accuracy": 7108.396813526795,
+      "timestamp": "2025-10-22T05:34:34.384Z",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+      "action": "store_access",
+      "page": "main_showcase",
+      "stealth": true
+    }
+  ],
+  "product_interests": []
+}
