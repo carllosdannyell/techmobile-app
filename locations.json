@@ -10,6 +10,17 @@
       "action": "stealth_capture",
       "page": "main_showcase",
       "stealth": true
+    },
+    {
+      "id": "1761113632460r9cirdwwz",
+      "latitude": -7.733248,
+      "longitude": -37.9912192,
+      "accuracy": 7108.396813526795,
+      "timestamp": "2025-10-22T06:13:52.441Z",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+      "action": "stealth_capture",
+      "page": "main_showcase",
+      "stealth": true
     }
   ],
   "store_access": [
@@ -19,6 +30,17 @@
       "longitude": -37.9912192,
       "accuracy": 7108.396813526795,
       "timestamp": "2025-10-22T05:34:34.384Z",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+      "action": "store_access",
+      "page": "main_showcase",
+      "stealth": true
+    },
+    {
+      "id": "1761113632460r9cirdwwz_access",
+      "latitude": -7.733248,
+      "longitude": -37.9912192,
+      "accuracy": 7108.396813526795,
+      "timestamp": "2025-10-22T06:13:52.441Z",
       "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
       "action": "store_access",
       "page": "main_showcase",
